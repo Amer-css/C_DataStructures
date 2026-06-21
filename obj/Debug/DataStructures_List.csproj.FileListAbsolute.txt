@@ -1,0 +1,7 @@
+C:\Users\amerb\Desktop\C++\C#\DataStructures_List\bin\Debug\DataStructures_List.exe.config
+C:\Users\amerb\Desktop\C++\C#\DataStructures_List\bin\Debug\DataStructures_List.exe
+C:\Users\amerb\Desktop\C++\C#\DataStructures_List\bin\Debug\DataStructures_List.pdb
+C:\Users\amerb\Desktop\C++\C#\DataStructures_List\obj\Debug\DataStructures_List.csproj.AssemblyReference.cache
+C:\Users\amerb\Desktop\C++\C#\DataStructures_List\obj\Debug\DataStructures_List.csproj.CoreCompileInputs.cache
+C:\Users\amerb\Desktop\C++\C#\DataStructures_List\obj\Debug\DataStructures_List.exe
+C:\Users\amerb\Desktop\C++\C#\DataStructures_List\obj\Debug\DataStructures_List.pdb
