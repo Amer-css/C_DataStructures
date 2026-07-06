@@ -1,7 +1,0 @@
-C:\Users\amerb\Desktop\C++\C#\Data Structures\bin\Debug\Data Structures.exe.config
-C:\Users\amerb\Desktop\C++\C#\Data Structures\bin\Debug\Data Structures.exe
-C:\Users\amerb\Desktop\C++\C#\Data Structures\bin\Debug\Data Structures.pdb
-C:\Users\amerb\Desktop\C++\C#\Data Structures\obj\Debug\Data Structures.csproj.AssemblyReference.cache
-C:\Users\amerb\Desktop\C++\C#\Data Structures\obj\Debug\Data Structures.csproj.CoreCompileInputs.cache
-C:\Users\amerb\Desktop\C++\C#\Data Structures\obj\Debug\Data Structures.exe
-C:\Users\amerb\Desktop\C++\C#\Data Structures\obj\Debug\Data Structures.pdb
