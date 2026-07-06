@@ -5,11 +5,19 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
+<<<<<<< HEAD
 [assembly: AssemblyTitle("Data Structures")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("Data Structures")]
+=======
+[assembly: AssemblyTitle("DataStructures_List")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("")]
+[assembly: AssemblyProduct("DataStructures_List")]
+>>>>>>> 2ec1344fead4812c092824d6c6fe4dbaf74943dd
 [assembly: AssemblyCopyright("Copyright ©  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +28,11 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
+<<<<<<< HEAD
 [assembly: Guid("89319d48-4ae2-495c-b7c7-c8499cd2b49e")]
+=======
+[assembly: Guid("d22d706e-ee5a-4bea-89bc-bcc90a955e18")]
+>>>>>>> 2ec1344fead4812c092824d6c6fe4dbaf74943dd
 
 // Version information for an assembly consists of the following four values:
 //
